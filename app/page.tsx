@@ -242,13 +242,13 @@ export default function Home() {
 
             <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-neutral-600 sm:text-xl lg:mx-0 lg:max-w-xl">
               Discover trusted barbers, hairstylists, nail technicians and
-              makeup artists near you. Compare profiles, review prices, agree the details and book with less
-              stress.
+              makeup artists near you. Compare profiles, review prices, agree
+              the details and book with less stress.
             </p>
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
               <a
-                href="#download"
+                href="#professionals"
                 className="rounded-full bg-red-600 px-8 py-4 text-center font-bold text-white shadow-[0_18px_45px_-15px_rgba(220,38,38,0.75)] transition duration-300 hover:-translate-y-1 hover:bg-red-700"
               >
                 Get early access
@@ -668,13 +668,17 @@ export default function Home() {
                   <div className="rounded-2xl bg-white/[0.08] p-4">
                     <p className="text-xs text-neutral-400">This week</p>
                     <p className="mt-2 text-2xl font-black text-white">₦84k</p>
-                    <p className="mt-1 text-xs text-red-400">Completed booking value</p>
+                    <p className="mt-1 text-xs text-red-400">
+                      Completed booking value
+                    </p>
                   </div>
 
                   <div className="rounded-2xl bg-white/[0.08] p-4">
                     <p className="text-xs text-neutral-400">Rating</p>
                     <p className="mt-2 text-2xl font-black text-white">4.9</p>
-                    <p className="mt-1 text-xs text-red-400">Verified reviews</p>
+                    <p className="mt-1 text-xs text-red-400">
+                      Verified reviews
+                    </p>
                   </div>
                 </div>
 
@@ -785,8 +789,8 @@ export default function Home() {
 
               <p className="mt-7 max-w-2xl text-lg leading-8 text-neutral-600">
                 Urban Styles gives independent professionals the tools to be
-                discovered, manage enquiries and bookings, agree prices directly and build a
-                trusted reputation with customers nearby.
+                discovered, manage enquiries and bookings, agree prices
+                directly and build a trusted reputation with customers nearby.
               </p>
 
               <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -812,7 +816,7 @@ export default function Home() {
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                 <a
-                  href="#download"
+                  href="#professionals"
                   className="rounded-full bg-red-600 px-8 py-4 text-center font-black text-white shadow-[0_18px_45px_-15px_rgba(220,38,38,0.75)] transition hover:-translate-y-1 hover:bg-red-700"
                 >
                   Join as a professional
@@ -829,5 +833,35 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Legal links */}
+      <section className="border-t border-red-100 bg-neutral-950 px-5 py-12 text-white sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-lg font-black">Urban Styles</p>
+            <p className="mt-2 text-sm text-neutral-400">
+              Easy book. Sharp look. No wahala.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-5 text-sm font-bold">
+            <a href="/privacy" className="transition hover:text-red-400">
+              Privacy Policy
+            </a>
+
+            <a href="/terms" className="transition hover:text-red-400">
+              Terms of Service
+            </a>
+
+            <a
+              href="mailto:hello@urbanstyles.app"
+              className="transition hover:text-red-400"
+            >
+              Contact
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
   );
+}
