@@ -92,7 +92,7 @@ const phoneServices = services.slice(0, 4);
 const benefits = [
   "Verified professionals",
   "Simple booking",
-  "Secure payments",
+  "Clear prices before booking",
 ];
 
 const steps = [
@@ -112,9 +112,9 @@ const steps = [
   },
   {
     number: "03",
-    title: "Book and pay securely",
+    title: "Confirm and book directly",
     description:
-      "Choose your preferred time, confirm the appointment and complete your payment securely.",
+      "Choose your preferred time, agree the service details, and pay the professional directly using the method you both accept.",
     icon: "✓",
   },
 ];
@@ -145,9 +145,9 @@ const professionalBenefits = [
     icon: "✓",
   },
   {
-    title: "Receive secure payments",
+    title: "Agree payment directly",
     description:
-      "Let customers pay through the platform and keep a clear record of every completed booking.",
+      "Set clear prices or price ranges, agree the final amount with each customer, and receive payment directly.",
     icon: "₦",
   },
   {
@@ -242,8 +242,8 @@ export default function Home() {
 
             <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-neutral-600 sm:text-xl lg:mx-0 lg:max-w-xl">
               Discover trusted barbers, hairstylists, nail technicians and
-              makeup artists near you. Compare, book and look your best without
-              the stress.
+              makeup artists near you. Compare profiles, review prices, agree the details and book with less
+              stress.
             </p>
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
@@ -668,7 +668,7 @@ export default function Home() {
                   <div className="rounded-2xl bg-white/[0.08] p-4">
                     <p className="text-xs text-neutral-400">This week</p>
                     <p className="mt-2 text-2xl font-black text-white">₦84k</p>
-                    <p className="mt-1 text-xs text-red-400">Earnings</p>
+                    <p className="mt-1 text-xs text-red-400">Completed booking value</p>
                   </div>
 
                   <div className="rounded-2xl bg-white/[0.08] p-4">
@@ -750,11 +750,11 @@ export default function Home() {
 
                   <div className="rounded-3xl bg-white/[0.08] p-5 text-white">
                     <p className="text-xs font-bold uppercase tracking-[0.2em] text-neutral-400">
-                      Next payout
+                      Direct payment
                     </p>
-                    <p className="mt-3 text-lg font-black">₦42,500</p>
+                    <p className="mt-3 text-lg font-black">Paid to you</p>
                     <p className="mt-2 text-sm text-neutral-400">
-                      Scheduled for Friday
+                      Customer and professional agree the method
                     </p>
                   </div>
                 </div>
@@ -785,7 +785,7 @@ export default function Home() {
 
               <p className="mt-7 max-w-2xl text-lg leading-8 text-neutral-600">
                 Urban Styles gives independent professionals the tools to be
-                discovered, manage bookings, receive payments and build a
+                discovered, manage enquiries and bookings, agree prices directly and build a
                 trusted reputation with customers nearby.
               </p>
 
@@ -831,4 +831,3 @@ export default function Home() {
       </section>
     </main>
   );
-}
